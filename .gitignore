@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
+.DS_Store
+
+# the Kaggle dataset is not redistributed here
+sudoku.csv
+
+# 24 MB ablation model, not needed by the app; remove this line to include it
+models/PPO-mlp_s*.zip

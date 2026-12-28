@@ -1,0 +1,8 @@
+gymnasium
+stable-baselines3
+sb3-contrib
+torch
+numpy
+pandas
+matplotlib
+gradio==6.33.0

@@ -1,0 +1,6 @@
+algorithm,runs,parameters,train_minutes,steps_to_90pct,largest_drop
+PPO,3,10162,7.913,3333.333,0.033
+A2C,3,10162,3.437,9333.333,0.287
+DQN,3,20324,14.817,4000.0,0.06
+PPO-mlp,1,2027226,1.26,,0.0
+PPO-nomask,1,10162,8.37,36000.0,0.0

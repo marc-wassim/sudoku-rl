@@ -1,3 +1,6 @@
+## Interactive UI
+![UI Screenshot 1](figures/ui1.png)
+![UI Screenshot 2](figures/ui2.png)
 # Solving Sudoku with Deep Reinforcement Learning
 
 Three deep RL algorithms (**DQN**, **A2C**, **PPO**) learn to solve Sudoku from rewards alone, using a custom
